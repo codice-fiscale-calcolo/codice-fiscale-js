@@ -1,0 +1,9 @@
+{
+  "name": "codice-fiscale-js",
+  "version": "1.0.0",
+  "description": "Verifica e calcolo del codice fiscale italiano, senza dipendenze",
+  "main": "codice-fiscale.js",
+  "scripts": { "test": "node test/test.js" },
+  "keywords": ["codice fiscale", "italia", "tax code", "validazione", "omocodia"],
+  "license": "MIT"
+}
